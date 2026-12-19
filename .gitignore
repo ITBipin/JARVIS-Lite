@@ -1,0 +1,31 @@
+# Build outputs
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.cache
+.vs/
+TestResults/
+
+# Python virtual environment and caches
+python/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Runtime local data and logs
+data/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Downloaded local speech and wake-word models (user-installed)
+models/vosk-model-*
+models/*.onnx
+models/*.tflite
+
+# Packaged archives
+*.zip

@@ -1,0 +1,12 @@
+# Pinned Python dependencies for JARVIS Lite local openWakeWord worker (Windows x64).
+# Recommended Python version: 3.11 or 3.12 (standard CPython, 64-bit).
+# Note: Python 3.14 may require installing openwakeword with --no-deps after installing
+# numpy, scipy, scikit-learn, tqdm, and a cp314-compatible onnxruntime wheel.
+
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+tqdm==4.67.1
+requests==2.32.3
+onnxruntime==1.20.1
+openwakeword==0.6.0
